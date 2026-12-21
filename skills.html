@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Skills - Kris</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #dbeafe, #f8fafc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #111;
+      padding: 20px;
+    }
+
+    /* BACK BUTTON */
+    .back-btn {
+      position: absolute;
+      top: 30px;
+      left: 40px;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(59,130,246,0.4);
+    }
+
+    /* CARD */
+    .card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 25px;
+      padding: 50px;
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 30px;
+    }
+
+    /* SKILLS GRID */
+    .skills-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background: rgba(59,130,246,0.08);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: left;
+      transition: 0.3s;
+      border: 1px solid rgba(59,130,246,0.15);
+    }
+
+    .skill:hover {
+      transform: translateY(-5px);
+      background: rgba(59,130,246,0.15);
+    }
+
+    .skill h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #1e3a8a;
+    }
+
+    .skill p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- BACK BUTTON -->
+  <a href="index.html" class="back-btn">← Back</a>
+
+  <!-- CARD -->
+  <div class="card">
+
+    <h1>My Skills</h1>
+
+    <div class="skills-box">
+
+      <div class="skill">
+        <h3>Python</h3>
+        <p>Writing clean scripts and backend logic, and solving problems with core Python.</p>
+      </div>
+
+      <div class="skill">
+        <h3>FastAPI</h3>
+        <p>Building REST APIs with routes, request handling, and data validation.</p>
+      </div>
+
+      <div class="skill">
+        <h3>Git & GitHub</h3>
+        <p>Version control, branching, and managing projects on GitHub.</p>
+      </div>
+
+      <div class="skill">
+        <h3>AI Tools & Prompt Engineering	</h3>
+        <p>Using AI tools with well-written prompts to learn faster and debug problems.</p>
+      </div>
+
+      <div class="skill">
+        <h3>Communication</h3>
+        <p>Explains technical ideas in a simple, clear way, in writing and in conversation</p>
+      </div>
+
+      <div class="skill">
+        <h3>Problem Solving</h3>
+        <p>Approaches challenges with logical and practical thinking.</p>
+      </div>
+
+      <div class="skill">
+        <h3>Self-Learning</h3>
+        <p>Learned Python, FastAPI, and Git through self-study, practice, and building projects.</p>
+      </div>
+
+      <!-- EXTRA PROFESSIONAL SKILLS -->
+      <div class="skill">
+        <h3>Teamwork</h3>
+        <p>Open to feedback, shares progress clearly, and supports teammates to finish work on time.</p>
+      </div>
+
+      <div class="skill">
+        <h3>Creativity</h3>
+        <p>Brings innovative ideas and unique approaches to problem-solving.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
